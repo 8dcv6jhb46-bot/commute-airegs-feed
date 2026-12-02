@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Commute AI Regs</title>
+    <link>https://8dcv6jhb46-bot.github.io/commute-airegs-feed/</link>
+    <atom:link href="https://8dcv6jhb46-bot.github.io/commute-airegs-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-gb</language>
+    <description>A personal revision podcast on UK clinical AI regulation and safety, for a fellowship interview and a framework on re-validating AI that keeps changing. Scripts are drafted by AI from regulator guidance, NHS standards and government reports, and voiced by synthetic speech. Not regulatory or legal advice: check the current documents.</description>
+    <itunes:author>Commute AI Regs</itunes:author>
+    <itunes:image href="https://8dcv6jhb46-bot.github.io/commute-airegs-feed/cover.png"/>
+    <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>AI Regs 0 · Trial: what changed this year</title>
+      <guid isPermaLink="false">commute-airegs-ep00</guid>
+      <pubDate>Wed, 02 Dec 2026 17:22:41 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-airegs-feed/releases/download/ep00/ep00.m4a" length="3403380" type="audio/x-m4a"/>
+      <itunes:duration>742</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A short trial of both formats. Ruth (regulator) and Owen (developer) argue about what changed in the UK regulation of AI in healthcare in 2026: the National Commission's 44 recommendations, the Government's response of 6 October accepting them all, NHS England's review of DCB0129 and DCB0160, and the MHRA's guidance on ambient voice technology. Then one mock panel question, with answer pauses.
+
+Chapters:
+0:00:00 Open
+0:01:04 It's only recommendations
+0:03:45 The safety standards are settled
+0:05:48 Panel question
+0:10:46 Your task
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not regulatory or legal advice: check the current documents.</description>
+    </item>
+  </channel>
+</rss>
