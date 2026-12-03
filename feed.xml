@@ -13,6 +13,21 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Gate test (throwaway, to be deleted)</title>
+      <guid isPermaLink="false">commute-airegs-gate-test</guid>
+      <pubDate>Thu, 03 Dec 2026 07:36:42 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-airegs-feed/releases/download/gate-test/gate-test.m4a" length="27249" type="audio/x-m4a"/>
+      <itunes:duration>5</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A one-line test of the gate in setup. It will be deleted.
+
+Chapters:
+0:00:00 Gate test
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not regulatory or legal advice: check the current documents.</description>
+    </item>
+    <item>
       <title>AI Regs 0 · Trial: what changed this year</title>
       <guid isPermaLink="false">commute-airegs-ep00</guid>
       <pubDate>Wed, 02 Dec 2026 17:22:41 +0000</pubDate>
