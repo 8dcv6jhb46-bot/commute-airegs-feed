@@ -13,6 +13,27 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>AI Regs 1 · Is our MDT agent a medical device?</title>
+      <guid isPermaLink="false">commute-airegs-ep01</guid>
+      <pubDate>Tue, 08 Dec 2026 00:30:08 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-airegs-feed/releases/download/ep01/ep01.m4a" length="8253461" type="audio/x-m4a"/>
+      <itunes:duration>1408</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Ruth (regulator) and Owen (developer) argue whether an agentic MDT assistant is a medical device. Intended purpose decides, under the MHRA's guidance; disclaimers don't fix scope; DCB0160 applies to any health IT system, device or not; and the Commission's qualification recommendation is accepted by the Government but not yet in law.
+
+Chapters:
+0:00:00 Open
+0:01:01 It supports the MDT, so it isn't a device
+0:05:39 What the model sometimes does isn't what we claim
+0:10:29 If it isn't a device, it isn't regulated
+0:15:26 The rules are too unclear to apply
+0:19:28 Your case
+0:21:57 Your task
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not regulatory or legal advice: check the current documents.</description>
+    </item>
+    <item>
       <title>AI Regs 0 · Trial: what changed this year</title>
       <guid isPermaLink="false">commute-airegs-ep00</guid>
       <pubDate>Wed, 02 Dec 2026 17:22:41 +0000</pubDate>
