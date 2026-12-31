@@ -13,6 +13,29 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>AI Regs 3 · Who carries the safety case?</title>
+      <guid isPermaLink="false">commute-airegs-ep03</guid>
+      <pubDate>Thu, 31 Dec 2026 19:39:54 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-airegs-feed/releases/download/ep03/ep03.m4a" length="9343040" type="audio/x-m4a"/>
+      <itunes:duration>1597</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>Ruth (regulator) and Owen (developer) argue over who carries the safety case for an MDT assistant. DCB0160 puts clinical risk management on the deploying trust (its own clinical safety officer, hazard log and safety case, and every vendor update through its own process), the National Commission says responsibility can't sit with one actor, and the 2018 standards are in force and under review. It opens with a correction to Episode 1: as the standards stand, the duty is to have regard to them.
+
+Chapters:
+0:00:00 Open
+0:01:01 Correction
+0:02:50 Rewind
+0:04:31 Our safety case covers you
+0:08:57 The clinician signs it off, so the clinician carries it
+0:14:27 We'll tell you when we update
+0:18:57 The standards are fine as they are
+0:22:36 Your case
+0:25:06 Your task
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not regulatory or legal advice: check the current documents.</description>
+    </item>
+    <item>
       <title>AI Regs 2 · You and your MDT agent</title>
       <guid isPermaLink="false">commute-airegs-ep02</guid>
       <pubDate>Thu, 31 Dec 2026 10:21:41 +0000</pubDate>
