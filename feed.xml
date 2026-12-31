@@ -13,6 +13,26 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>AI Regs 2 · You and your MDT agent</title>
+      <guid isPermaLink="false">commute-airegs-ep02</guid>
+      <pubDate>Thu, 31 Dec 2026 10:21:41 +0000</pubDate>
+      <enclosure url="https://github.com/8dcv6jhb46-bot/commute-airegs-feed/releases/download/ep02/ep02.m4a" length="6281359" type="audio/x-m4a"/>
+      <itunes:duration>1579</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <description>A mock panel on four near-certain questions: why this fellowship and why now; your project and what you've learned; its biggest safety risk; and your weakest curriculum theme. Owen's model answers use only the listener's role, the fellowship's curriculum, the MHRA's guidance, the AI Airlock's findings, DCB0160 and the National Commission's report and the Government's response, and they claim no study results.
+
+Chapters:
+0:00:00 Open
+0:01:45 Why this fellowship, and why now?
+0:07:24 Your project, and what you've learned
+0:13:21 The biggest safety risk
+0:19:09 Your weakest curriculum theme
+0:24:50 Your task
+
+Personal revision material, AI-drafted with synthetic voices. Patients are fictional. Not regulatory or legal advice: check the current documents.</description>
+    </item>
+    <item>
       <title>AI Regs 1 · Is our MDT agent a medical device?</title>
       <guid isPermaLink="false">commute-airegs-ep01</guid>
       <pubDate>Tue, 08 Dec 2026 00:30:08 +0000</pubDate>
